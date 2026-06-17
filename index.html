@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>어머니 칠순 잔치 초대장</title>
+  
+  <meta property="og:title" content="어머니 칠순 잔치에 초대합니다">
+  <meta property="og:description" content="2026년 7월 25일 (토) 12:00 | 서울 종로구 삼청로 4">
+  <meta property="og:type" content="website">
+
+  <link href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400;700&family=Song+Myung&family=Nanum+Pen+Script&display=swap" rel="stylesheet">
+  
+  <style>
+    /* 기본 배경 설정 */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Nanum Myeongjo', serif;
+      /* 은은한 미색 배경에 부드러운 꽃무늬 텍스처 느낌 */
+      background-color: #fcf9f5;
+      background-image: url('https://www.transparenttextures.com/patterns/clean-gray-paper.png');
+      color: #333;
+      line-height: 1.8;
+      padding: 30px 15px;
+    }
+
+    /* 초대장 카드 디자인 */
+    .card {
+      max-width: 450px;
+      margin: 0 auto;
+      background: #ffffff;
+      padding: 50px 25px;
+      border-radius: 30px 30px 0 0; /* 위쪽만 둥글게 */
+      box-shadow: 0 15px 35px rgba(139, 115, 85, 0.1);
+      position: relative;
+      overflow: hidden;
+      border: 1px solid #f0e6d6;
+    }
+
+    /* 꽃 장식 요소 (이미지 대신 기호로 우아하게) */
+    .deco { font-size: 24px; color: #d4a373; margin-bottom: 10px; opacity: 0.7; }
+
+    /* 헤더 제목 */
+    .header { 
+      font-family: 'Song Myung', serif;
+      font-size: 28px; 
+      letter-spacing: 2px;
+      margin-bottom: 40px; 
+      color: #8b7355;
+    }
+
+    /* 사진 영역 */
+    .hero-img { 
+      width: 100%; 
+      border-radius: 15px; 
+      margin-bottom: 40px; 
+      overflow: hidden;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+      border: 5px solid #fff; /* 사진에 흰 테두리 효과 */
+    }
+    .hero-img img { width: 100%; display: block; object-fit: cover; }
+
+    /* 본문 메시지 */
+    .message { 
+      font-size: 17px; 
+      color: #555; 
+      margin-bottom: 50px;
+      word-break: keep-all; /* 단어가 잘리지 않게 */
+    }
+    .message .highlight { font-family: 'Nanum Pen Script', cursive; font-size: 26px; color: #bc8a5f; display: block; margin-bottom: 10px; }
+
+    /* 상세 정보 섹션 */
+    .info-section { 
+      background-color: #fdfaf5;
+      padding: 35px 20px; 
+      border-radius: 20px;
+      margin-bottom: 30px; 
+    }
+    .info-row { margin-bottom: 25px; }
+    .info-row b { 
+      display: inline-block; 
+      color: #8b7355; 
+      font-size: 14px; 
+      border-bottom: 1px solid #d4a373;
+      margin-bottom: 8px;
+      padding-bottom: 2px;
+    }
+    .info-row p { font-size: 16px; font-weight: 500; }
+
+    /* 지도 및 길찾기 버튼 */
+    .map-container { margin-top: 15px; border-radius: 15px; overflow: hidden; border: 1px solid #eee; }
+    .map-container iframe { width: 100%; height: 230px; border: none; display: block; }
+    
+    .btn-naver { 
+      display: block; 
+      background-color: #03c75a; 
+      color: white; 
+      text-decoration: none; 
+      padding: 15px; 
+      border-radius: 12px; 
+      margin-top: 15px; 
+      font-weight: bold; 
+      font-size: 16px;
+      box-shadow: 0 4px 10px rgba(3, 199, 90, 0.2);
+    }
+
+    /* 주차 안내 박스 */
+    .parking-box { 
+      text-align: left;
+      background: #f8f8f8; 
+      padding: 20px; 
+      border-radius: 15px; 
+      font-size: 14px; 
+      line-height: 1.7;
+      border-left: 4px solid #d4a373;
+    }
+    .parking-box b { color: #8b7355; font-size: 15px; display: block; margin-bottom: 5px; }
+
+    /* 하단 맺음말 */
+    .closing { 
+      font-family: 'Song Myung', serif;
+      font-size: 19px; 
+      color: #8b7355; 
+      margin-top: 50px; 
+    }
+  </style>
+</head>
+<body>
+
+<div class="card">
+  <div class="deco">✿</div>
+  <div class="header">어머니 칠순 잔치</div>
+  
+  <div class="hero-img">
+    <img src="1526199426699.jpg" alt="어머니 사진">
+  </div>
+
+  <div class="message">
+    <span class="highlight">꽃보다 고우신 우리 어머니</span>
+    저희 어머니의 칠순을 맞아<br>
+    가족과 일가친척분들을 모시고<br>
+    식사 자리를 가지려고 합니다.<br><br>
+    귀한 시간 내어주셔서<br>
+    함께 축하해 주시면 감사하겠습니다.
+  </div>
+
+  <div class="info-section">
+    <div class="info-row">
+      <b>일 시</b>
+      <p>2026년 7월 25일 (토) 12:00</p>
+    </div>
+    <div class="info-row">
+      <b>장 소</b>
+      <p>서울 종로구 삼청로 4, 4층</p>
+    </div>
+    
+    <div class="map-container">
+      <iframe src="https://maps.google.com/maps?q=서울 종로구 삼청로 4&t=&z=16&ie=UTF8&iwloc=&output=embed" allowfullscreen></iframe>
+    </div>
+    
+    <a href="https://map.naver.com/p/search/서울%20종로구%20삼청로%204" target="_blank" class="btn-naver">
+      📍 네이버 지도에서 길찾기
+    </a>
+  </div>
+
+  <div class="parking-box">
+    <b>🚗 주차 안내</b>
+    서울 종로구 율곡로 6<br>
+    아마노 트윈트리타워 주차장을 이용해 주십시오.
+  </div>
+
+  <div class="closing">
+    기쁜 마음으로 기다리겠습니다.<br>
+    감사합니다!
+  </div>
+</div>
+
+</body>
+</html>
